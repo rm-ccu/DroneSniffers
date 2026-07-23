@@ -1,5 +1,7 @@
 # DroneSniffers
 
+[![DroneSniffers banner](images/banner.gif)](images/banner.gif)
+
 Audio-based drone classification system built for a national defence hackathon — identifies drone type from acoustic signature alone, achieving 70% accuracy and placing 4th out of 87 teams.
 
 Given a `.wav` recording of a drone in flight, the pipeline extracts a fixed-length feature vector (MFCCs + deltas, spectral centroid/bandwidth/rolloff, zero-crossing rate, RMS energy) and feeds it to a gradient-boosted classifier trained to distinguish between 10 drone types by manufacturer (General Atomics, Parrot, AeroVironment, Skydio, Baykar, Autel Robotics, Northrop Grumman, Holy Stone, Elbit Systems, Wingtra).
